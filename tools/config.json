@@ -1,0 +1,33 @@
+{
+ "n": 3885,
+ "name": "Meeting Access Check",
+ "function": "accessibility evaluator for accessible meetings with a local checklist and exportable report",
+ "palette": "#bef264",
+ "layout": "ledger",
+ "port": 38850,
+ "defaults": [
+  34.0,
+  21.0,
+  6.0,
+  22.0
+ ],
+ "result": [
+  61.76,
+  13.0,
+  286.0,
+  46.15
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"68\" r=\"38\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"8\"/><path d=\"M60 68 V44 M60 68 L78 78\" stroke=\"#bef264\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M46 14 H74 M60 14 V30\" stroke=\"#bef264\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
